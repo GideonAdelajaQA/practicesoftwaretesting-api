@@ -1,0 +1,16 @@
+{
+  "name": "practicesoftwaretesting-api-tests",
+  "version": "1.0.0",
+  "description": "API test automation for https://api.practicesoftwaretesting.com using Newman (Postman CLI)",
+  "scripts": {
+    "test": "newman run PracticeSoftwareTesting_API.postman_collection.json --reporters cli,htmlextra --reporter-htmlextra-export reports/api-test-report.html",
+    "test:cli": "newman run PracticeSoftwareTesting_API.postman_collection.json",
+    "test:json": "newman run PracticeSoftwareTesting_API.postman_collection.json --reporters json --reporter-json-export reports/results.json"
+  },
+  "devDependencies": {
+    "newman": "^6.1.0",
+    "newman-reporter-htmlextra": "^1.23.1"
+  },
+  "author": "Gideon Adelaja",
+  "license": "ISC"
+}
