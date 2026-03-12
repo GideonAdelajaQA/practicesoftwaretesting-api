@@ -6,19 +6,11 @@
 
 ---
 
-## 📁 Project Structure
-
-```
-practicesoftwaretesting-api/
-├── PracticeSoftwareTesting_API.postman_collection.json   ← Import into Postman
-├── package.json                                          ← Newman runner config
-├── reports/                                              ← Auto-generated after run
-└── README.md
-```
+##  Project Structure
 
 ---
 
-## 🧪 What's Tested
+## What's Tested
 
 | # | Feature          | Total Requests | Positive | Negative |
 |---|------------------|---------------|----------|----------|
@@ -33,7 +25,7 @@ practicesoftwaretesting-api/
 
 ---
 
-## ✅ Test Validations Per Request
+## Test Validations Per Request
 
 Every request validates:
 - **Status code** (correct HTTP code for success and error cases)
@@ -45,7 +37,7 @@ Every request validates:
 
 ---
 
-## 🔄 How the Collection Works
+## How the Collection Works
 
 The collection is **stateful** — variables flow between requests automatically:
 
@@ -63,43 +55,9 @@ Logout → uses authToken, clears it after
 
 A **unique email** is generated automatically at runtime using a timestamp, so every run creates a fresh test user and avoids duplicate registration errors.
 
----
 
-## 🚀 Option A: Run in Postman (Recommended for Submission)
 
-1. Open **Postman**
-2. Click **Import** → select `PracticeSoftwareTesting_API.postman_collection.json`
-3. Click the collection → **Run collection**
-4. Click **Run Practice Software Testing**
-5. View results with pass/fail per assertion
-
----
-
-## 🖥️ Option B: Run via Newman (Command Line)
-
-### Install
-```bash
-npm install
-```
-
-### Run with HTML report
-```bash
-npm test
-```
-Report saved to: `reports/api-test-report.html`
-
-### Run CLI only (no report)
-```bash
-npm run test:cli
-```
-
-### Prerequisites
-- Node.js v16+
-- npm
-
----
-
-## 📋 Test Cases Summary
+## Test Cases Summary
 
 ### 1. Register New User
 
@@ -148,12 +106,11 @@ npm run test:cli
 
 ---
 
-## ⚠️ Notes
+## Notes
 
 - **Forgot Password** (TC-API-FP02): A security best practice is to return `200` even for unknown emails to prevent user enumeration. Both `200` and `404` are accepted in the test.
 - **Change Password flow**: TC-API-CP01 runs after TC-API-L01 — the auth token from login is automatically passed via the `authToken` collection variable.
 - The collection uses **pre-request scripts** to generate a unique email on each run, ensuring test isolation.
 
----
 
-*Prepared by: Gideon Adelaja — QA Engineer / Software Tester*
+Prepared by: Gideon Adelaja — QA Engineer 
