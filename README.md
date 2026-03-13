@@ -4,7 +4,7 @@
 > API Under Test: [https://api.practicesoftwaretesting.com](https://api.practicesoftwaretesting.com)  
 > Tool: Postman + Newman (CLI runner)
 
----
+Link to the Postman coolection https://gideon-adelaja-7353230.postman.co/workspace/GideonQA's-Workspace~d220ac7d-99c4-4659-82c9-7723e97323c3/collection/52652096-329bb86e-03a8-4225-8026-392070eb64a6?action=share&source=copy-link&creator=52652096
 
 ##  Project Structure
 
